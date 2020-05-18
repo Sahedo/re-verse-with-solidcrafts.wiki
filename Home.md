@@ -1,9 +1,9 @@
-# Re-verce project
+# Вселенная-наоборот
 
-Re-verse is gipothetical universe versa, wich space filled by infinite [Solid Primary Materia](Solid) (called as Solid, sometimes as Prime), which is electrical gas and single protons. In this world peoples live in some voids, filled by secondary materias. Many of them travel thru the Solid on giant drill mashines, called Solidcrafts. These machines, son, are charged from the electrical energy of the Solid during its drilling.
+Вселенная-наоборот - это гипотетическая вселенная, весь объём пространства которой заполнен бесконечной [Первичной Материей](Solid) (так же называемой Твердью, иногда Толщей), которая представляет собой электронный газ и простые протоны. В этом мире люди обитают в различных [полостях](Voids), заполненных вторичными материями. Многие люди перемещаются сквозь Толщу на гигантских буровых машинах [толщеходах](Solidcraft). Эти машины заряжаются от электрической энергии Толщи в процессе её бурения.
 
-The Solid has infinite mass and infinite gravity, balanced over its entire volume, which looks like weightlessness. However, in voids there is a phenomenon of displacement of gravity. The balance of gravitational forces is deformed at the void boundary and the gravitational vector is directed to this boundary from both sides.
+Первичная Твердь обладает бесконечной массой и бесконечной же гравитацией, уравновешенной по всему пространству, что проявляется как невесомость. Однако, в полостях существует феномен вытеснения тяготения. Баланс сил тяготения смещается к границе полости и вектор гравитации всегда направлен к ней, как изнутри, так и снаружи.
 
-In the center of the void world gravity balanced again, and there is also the weightlessness. Often in this place of voids a fragment of primary matter hangs and processes of radiation of energy are started in it. Thanks to this, such voids are illuminated by their inner sun. It is in these voids biological life was born and developed.
+В центре полости окружающее тяготение снова выравнивается и там снова образуется невесомость. Часто в этом месте полостей зависает фрагмент Первичной Тверди, в котором запускаются процессы излучения энергии. Благодаря этому, такие полости освещены своим внутренним Солнцем. Именно в таких полостях зародилась и развилась биологическая жизнь.
 
-However, in this universe, on the contrary, there is the so-called primary life. Small in size, luminous creatures, their behavior similar to rats. They easily tolerate staying in the primary solid and move through it from one void to the other.
+Тем не менее, в этой вселенной-наоборот существует и так называемая первичная жизнь. Небольшие размером светящиеся [существа](Primorats), своим поведением похожие на крыс. Они с легкостью переносят пребывание в Толще и перемещаются по ней от полости к полости.
